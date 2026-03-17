@@ -1,8 +1,5 @@
-import math
-
-from fastapi import APIRouter, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordRequestForm
-from fastapi import Depends
 
 from app.core.security import create_access_token, verify_password
 from app.db.fake_db import fake_users_db

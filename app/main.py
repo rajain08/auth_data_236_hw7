@@ -5,7 +5,8 @@ from app.routers import auth, courses, users
 app = FastAPI(
     title="DATA 236 Demo 7 - JWT Authentication & Authorization",
     version="1.0.0",
-    description="FastAPI demo for authentication, authorization, linting, and CI pipeline.",
+    description="FastAPI demo for authentication, authorization, linting, "
+    "and CI pipeline.",
 )
 
 
